@@ -61,7 +61,7 @@ if st.button("Jalankan Prediksi Otomatis", type="primary"):
             
             # Baris pertama tidak punya data "sebelumnya", jadi ambil basis dari dirinya sendiri
             if i == 0:
-                digit_dasar = int(4d_sekarang[idx_posisi])
+                digit_dasar = int(data_4d_sekarang[idx_posisi])
             else:
                 # Mengambil digit dari baris SEBELUMNYA untuk memprediksi hasil baris SEKARANG
                 digit_dasar = int(list_4d[i-1][idx_posisi])
@@ -71,11 +71,11 @@ if st.button("Jalankan Prediksi Otomatis", type="primary"):
             
             # Format tampilan: jika baris terakhir, beri penanda khusus (Keluaran Terakhir)
             if i == len(list_4d) - 1:
-                baris_teks = f"**{4d_sekarang} = {prediksi_kanan} {kode_posisi} (Keluaran Terakhir)**"
+                baris_teks = f"**{data_4d_sekarang} = {prediksi_kanan} {kode_posisi} (Keluaran Terakhir)**"
             else:
                 # Menyeimbangkan pemakaian tanda '=' atau spasi seperti contoh teks Anda
                 separator = " = " if i % 2 != 0 else " "
-                baris_teks = f"{4d_sekarang}{separator}{prediksi_kanan} {kode_posisi}"
+                baris_teks = f"{data_4d_sekarang}{separator}{prediksi_kanan} {kode_posisi}"
             
             teks_output.append(baris_teks)
             st.markdown(baris_teks)
