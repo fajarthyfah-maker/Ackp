@@ -57,7 +57,7 @@ if st.button("Jalankan Prediksi Otomatis", type="primary"):
         
         # Iterasi dari baris pertama sampai terakhir
         for i in range(len(list_4d)):
-            4d_sekarang = list_4d[i]
+            data_4d_sekarang = list_4d[i]
             
             # Baris pertama tidak punya data "sebelumnya", jadi ambil basis dari dirinya sendiri
             if i == 0:
